@@ -220,13 +220,13 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="152.98322500647456" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="152.98322500647456" y="0" width="78.89659860696443" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="152.98322500647456" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="152.98322500647456" y="0" width="78.89659860696443" height="8" fill="#3572A5"/>
                     <rect mask="url(#languages-bar)" x="231.879823613439" y="0" width="75.38556099927035" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="307.26538461270934" y="0" width="59.636658894089926" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="307.26538461270934" y="0" width="59.636658894089926" height="8" fill="#DA5B0B"/>
                     <rect mask="url(#languages-bar)" x="366.90204350679926" y="0" width="36.40803083310167" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="403.31007433990095" y="0" width="29.255091609674597" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="432.56516594957554" y="0" width="23.74920444504521" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="403.31007433990095" y="0" width="29.255091609674597" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="432.56516594957554" y="0" width="23.74920444504521" height="8" fill="#A97BFF"/>
                     <rect mask="url(#languages-bar)" x="456.3143703946208" y="0" width="3.6856296053792383" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
@@ -234,7 +234,7 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 Java
                             </div>
@@ -267,7 +267,7 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#A97BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 Kotlin
                             </div>
@@ -280,7 +280,7 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 Python
                             </div>
@@ -291,7 +291,7 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#DA5B0B" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 Jupyter Notebook
                             </div>
@@ -302,7 +302,7 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#f34b7d" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 C++
                             </div>
